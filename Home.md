@@ -8,3 +8,6 @@ A short [story about Mempoi birth](https://medium.com/@lucorset/mempoi-a-mempo-m
 
 ### [Diagrams](https://github.com/firegloves/MemPOI/wiki/Diagrams)
 Here you can find a set of diagrams describing the MemPOI flow.
+
+### Quick tips
+
