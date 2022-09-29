@@ -11,9 +11,10 @@ MempoiTableBuilder mempoiTableBuilder = MempoiTableBuilder.aMempoiTable()
                 .withAreaReferenceSource("A1:F100");
 
 MempoiSheet mempoiSheet = MempoiSheetBuilder.aMempoiSheet()
-                 .withPrepStmt(prepStmt)
-                 .withMempoiTableBuilder(mempoiTableBuilder)
-                 .build();
+                .withPrepStmt(prepStmt)
+                .withWorkbook(workbook)
+                .withMempoiTableBuilder(mempoiTableBuilder)
+                .build();
 
 MemPOI memPOI = MempoiBuilder.aMemPOI()
                 .withWorkbook(workbook)
